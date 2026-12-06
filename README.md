@@ -1,16 +1,64 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kishankathrotia/kishankathrotia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/kishankathrotia/gapless-portfolio/main/logo.svg" alt="Gapless logo" width="72" />
 
-Here are some ideas to get you started:
+# Kishan Kathrotia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Data and AI program delivery · Founder of Gapless**
+
+Chicago, Illinois
+
+[Gapless portfolio](https://github.com/kishankathrotia/gapless-portfolio) ·
+[Gapless website](https://gapless.carrd.co/) ·
+[LinkedIn](https://www.linkedin.com/in/kishan-kathrotia)
+
+</div>
+
+## About
+
+I lead data implementation and AI agent delivery at WTW, where I govern 32 production Microsoft Copilot Studio agents used by about 2,000 employees and manage a team across four countries.
+
+My work is turning ambiguous business problems into shipped systems: clear scope, accountable owners, secure data flows, measurable outcomes, and adoption after launch.
+
+## Selected work
+
+### [Gapless](https://github.com/kishankathrotia/gapless-portfolio)
+
+Gapless is a free iOS app that turns a career change into a skill plan. It compares a current role with a target role, identifies missing skills, surfaces learning resources, and shows relevant jobs.
+
+It is the tool I wished I had during my own job hunt, and my way of helping people how I can.
+
+**Architecture**
+
+- SwiftUI iOS app with a native design system
+- Supabase Postgres, Auth, RPC, and Edge Functions
+- Server-side AI provider routing with free-tier fallback
+- Career and skill data informed by the O*NET® 31.0 Database
+- Learning resources resolved from real provider sources, not generated URLs
+- Job search through a server-side Adzuna proxy
+
+## How I work
+
+- Start with the user problem, then choose the smallest system that solves it well
+- Keep secrets and provider keys server-side
+- Design for failure with fallbacks, caching, and rate limits
+- Prefer clear documentation and decisions another person can maintain
+- Ship, measure, and improve instead of polishing forever
+
+## Focus areas
+
+- AI agent delivery and governance
+- Data implementation and platform programs
+- Technical program management
+- Product-minded delivery
+- SwiftUI and Supabase
+
+## Currently
+
+- Building Gapless toward launch
+- Interested in thoughtful open-source documentation and accessibility contributions
+- Open to connecting with people working on AI delivery, career tools, and public-good technology
+
+---
+
+<sub>Gapless includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. Gapless has modified and supplemented some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.</sub>
