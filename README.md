@@ -14,13 +14,17 @@ Chicago, Illinois
 
 </div>
 
-## About
+## Point of view
 
-I lead data implementation and AI agent delivery at WTW, where I govern 32 production Microsoft Copilot Studio agents used by about 2,000 employees and manage a team across four countries.
+AI delivery is not finished when a model works in a demo. It is finished when people can trust it, use it, and keep using it after launch.
 
-My work is turning ambiguous business problems into shipped systems: clear scope, accountable owners, secure data flows, measurable outcomes, and adoption after launch.
+I lead data implementation and AI agent delivery at WTW, turning ambiguous business problems into shipped systems with clear scope, accountable owners, secure data flows, measurable outcomes, and adoption after launch.
 
-## Selected work
+| Production AI agents governed | Employees using them | Team footprint |
+| ---: | ---: | ---: |
+| **32** | **About 2,000** | **Four countries** |
+
+## Products and proof
 
 ### [Gapless](https://github.com/kishankathrotia/gapless-portfolio)
 
@@ -36,6 +40,12 @@ It is the tool I wished I had during my own job hunt, and my way of helping peop
 - Career and skill data informed by the O*NET® 31.0 Database
 - Learning resources resolved from real provider sources, not generated URLs
 - Job search through a server-side Adzuna proxy
+
+## Momentum
+
+- Building Gapless toward launch
+- Governing production Microsoft Copilot Studio agents at enterprise scale
+- Interested in thoughtful open-source documentation and accessibility contributions
 
 ## How I work
 
@@ -53,11 +63,9 @@ It is the tool I wished I had during my own job hunt, and my way of helping peop
 - Product-minded delivery
 - SwiftUI and Supabase
 
-## Currently
+## Start a conversation
 
-- Building Gapless toward launch
-- Interested in thoughtful open-source documentation and accessibility contributions
-- Open to connecting with people working on AI delivery, career tools, and public-good technology
+I am open to connecting with people working on AI delivery, career tools, and public-good technology.
 
 ---
 
