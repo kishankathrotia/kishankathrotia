@@ -4,9 +4,7 @@
 
 # Kishan Kathrotia
 
-**Data and AI program delivery · Founder of Gapless**
-
-Chicago, Illinois
+**Founder of Gapless**
 
 [Gapless portfolio](https://github.com/kishankathrotia/gapless-portfolio) ·
 [Gapless website](https://gapless.carrd.co/) ·
@@ -16,13 +14,9 @@ Chicago, Illinois
 
 ## Point of view
 
-AI delivery is not finished when a model works in a demo. It is finished when people can trust it, use it, and keep using it after launch.
+Useful tools should be clear, honest about their limits, and free to try when the people who need them most may already be under pressure.
 
-I lead data implementation and AI agent delivery at WTW, turning ambiguous business problems into shipped systems with clear scope, accountable owners, secure data flows, measurable outcomes, and adoption after launch.
-
-| Production AI agents governed | Employees using them | Team footprint |
-| ---: | ---: | ---: |
-| **32** | **About 2,000** | **Four countries** |
+I build personal projects around that idea, starting with Gapless.
 
 ## Products and proof
 
@@ -44,10 +38,10 @@ It is the tool I wished I had during my own job hunt, and my way of helping peop
 ## Momentum
 
 - Building Gapless toward launch
-- Governing production Microsoft Copilot Studio agents at enterprise scale
+- Improving skill plans, learning resources, and job matching
 - Interested in thoughtful open-source documentation and accessibility contributions
 
-## How I work
+## How I build
 
 - Start with the user problem, then choose the smallest system that solves it well
 - Keep secrets and provider keys server-side
@@ -57,15 +51,15 @@ It is the tool I wished I had during my own job hunt, and my way of helping peop
 
 ## Focus areas
 
-- AI agent delivery and governance
-- Data implementation and platform programs
-- Technical program management
-- Product-minded delivery
+- Career tools
 - SwiftUI and Supabase
+- Practical AI features with clear fallbacks
+- Accessibility and plain-language design
+- Public-good technology
 
 ## Start a conversation
 
-I am open to connecting with people working on AI delivery, career tools, and public-good technology.
+I am open to connecting with people building career tools and public-good technology.
 
 ---
 
