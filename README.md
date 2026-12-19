@@ -24,6 +24,19 @@ Useful tools should be clear, honest about their limits, and free to try when th
 
 I build personal projects around that idea, starting with **Gapless**, the tool I wished I had during my own job hunt and my way of helping people how I can.
 
+## ✦ about me
+
+<div align="center">
+  <img src="stars.svg" alt="Stars" width="100%" />
+</div>
+
+- Chicago based, MBA
+- Leads a global team across the US, Canada, India, and the Philippines
+- Built Gapless free because a career change should not cost money
+- Claude Certified Developer Foundations, CCDV-F
+- Interested in space, philosophy, nature, exploration, physics, and human achievement
+- Thinker
+
 ## 🚀 currently shipping: Gapless
 
 > **A free iOS app that turns a career change into a skill plan.**
