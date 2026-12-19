@@ -22,24 +22,31 @@ I build personal projects around that idea, starting with Gapless.
 
 ### [Gapless](https://github.com/kishankathrotia/gapless-portfolio)
 
-Gapless is a free iOS app that turns a career change into a skill plan. It compares a current role with a target role, identifies missing skills, surfaces learning resources, and shows relevant jobs.
+Gapless is a free iOS app for anyone changing careers or starting out. Enter where you are and where you want to be. Gapless finds the missing skills, matches one quality free teaching resource per skill, shows relevant jobs, and helps update your resume when you check skills off.
 
 It is the tool I wished I had during my own job hunt, and my way of helping people how I can.
+
+**Status, December 2026**
+
+- Build 5 submitted for external TestFlight Beta Review on December 18, 2026
+- Public TestFlight link pending Apple approval: https://testflight.apple.com/join/cU9TYpEq
+- One quality active teaching resource per skill, varied sources across each plan, no generic filler
+- Resume panel that unlocks an updated resume after all skills are checked off
+- Degree and license badge for roles that require a credential, with credit when a resume already shows it
+- Privacy fix so one account never sees another account resume on the same device
 
 **Architecture**
 
 - SwiftUI iOS app with a native design system
 - Supabase Postgres, Auth, RPC, and Edge Functions
-- Server-side AI provider routing with free-tier fallback
-- Career and skill data informed by the O*NET® 31.0 Database
-- Learning resources resolved from real provider sources, not generated URLs
+- Career and skill data informed by the O*NET 31.0 Database
+- Learning resources from real provider catalogs and APIs, never generated URLs
 - Job search through a server-side Adzuna proxy
+- Server-side AI routing with Groq first and OpenRouter fallback
 
-## Momentum
+**Resources Gapless calls on**
 
-- Building Gapless toward launch
-- Improving skill plans, learning resources, and job matching
-- Interested in thoughtful open-source documentation and accessibility contributions
+O*NET, MIT OpenCourseWare, Khan Academy, YouTube, OpenLearn, OpenStax, LibreTexts, Wikibooks, freeCodeCamp, Microsoft Learn, Onshape, Autodesk Fusion, NASA, FAA, SAMHSA, CDC, OSHA, Cisco NetAcad, ACA, HP LIFE, Google Skills, a curated free certificate catalog, Adzuna, and Groq with OpenRouter fallback.
 
 ## How I build
 
@@ -63,4 +70,4 @@ I am open to connecting with people building career tools and public-good techno
 
 ---
 
-<sub>Gapless includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. Gapless has modified and supplemented some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.</sub>
+<sub>Gapless includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET is a trademark of USDOL/ETA. Gapless has modified and supplemented some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.</sub>
