@@ -33,7 +33,7 @@ I build personal projects around that idea, starting with **Gapless**, the tool 
 - Chicago based, MBA
 - Leads a global team across the US, Canada, India, and the Philippines
 - Built Gapless free because a career change should not cost money
-- Claude Certified Developer Foundations, CCDV-F
+- Claude Certified Developer Foundations, CCDV-F, sponsored through Claude Partner Network
 - Interested in space, philosophy, nature, exploration, physics, and human achievement
 - Thinker
 
@@ -80,7 +80,7 @@ O*NET, MIT OpenCourseWare, Khan Academy, YouTube, OpenLearn, OpenStax, LibreText
 
 ## 🏅 credential
 
-**CCDV-F, Claude Certified Developer Foundations**
+**CCDV-F, Claude Certified Developer Foundations, sponsored through Claude Partner Network**
 
 ## 💡 how I build
 
