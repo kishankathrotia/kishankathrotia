@@ -37,6 +37,12 @@ I build personal projects around that idea, starting with **Gapless**, the tool 
 - Interested in space, philosophy, nature, exploration, physics, and human achievement
 - Thinker
 
+- Program delivery and AI governance, not a traditional coder. I build with AI coding agents, direct the work, review it, and test it.
+
+## how I build
+
+I do not code traditionally. My work is program delivery and AI governance. I build through AI-assisted development: I set direction, work with AI coding agents, review the output, test on device, and own the product decisions.
+
 ## 🚀 currently shipping: Gapless
 
 > **A free iOS app that turns a career change into a skill plan.**
