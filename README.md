@@ -18,7 +18,7 @@
 
 </div>
 
-## hey, I am Kishan 👋
+## hey, I am Kishan
 
 Useful tools should be clear, honest about their limits, and free to try when the people who need them most may already be under pressure.
 
@@ -43,7 +43,7 @@ I build personal projects around that idea, starting with **Gapless**, the tool 
 
 I do not code traditionally. My work is program delivery and AI governance. I build through AI-assisted development: I set direction, work with AI coding agents, review the output, test on device, and own the product decisions.
 
-## 🚀 currently shipping: Gapless
+## currently shipping: Gapless
 
 > **A free iOS app that turns a career change into a skill plan.**
 
@@ -51,14 +51,14 @@ Enter where you are and where you want to be. Gapless finds the missing skills, 
 
 | status | detail |
 |---|---|
-| 📱 Build 5 | Submitted for external TestFlight Beta Review on December 18, 2026 |
-| 🔗 Public link | Pending Apple approval: https://testflight.apple.com/join/cU9TYpEq |
-| 🎓 Resources | One active teaching resource per skill, varied sources, no generic filler |
-| 📄 Resume | Panel unlocks an updated resume after all skills are checked off |
-| 🎖️ Badge | Degree and license badge, with credit when a resume already shows it |
-| 🔒 Privacy | One account never sees another account resume on the same device |
+| Build 5 | Submitted for external TestFlight Beta Review on December 18, 2026 |
+| Public link | Pending Apple approval: https://testflight.apple.com/join/cU9TYpEq |
+| Resources | One active teaching resource per skill, varied sources, no generic filler |
+| Resume | Panel unlocks an updated resume after all skills are checked off |
+| Badge | Degree and license badge, with credit when a resume already shows it |
+| Privacy | One account never sees another account resume on the same device |
 
-## 🧰 stack
+## stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=swift,supabase,postgres,typescript,deno,github,xcode&theme=light" alt="Tech stack icons" />
@@ -71,7 +71,7 @@ Enter where you are and where you want to be. Gapless finds the missing skills, 
 - **Jobs:** server-side Adzuna proxy, relevant listings only
 - **AI:** Groq first, OpenRouter fallback, server-side only
 
-## 📚 resources Gapless calls on
+## resources Gapless calls on
 
 ![O*NET](https://img.shields.io/badge/O*NET-career%20data-189EFF?style=flat-square)
 ![MIT OCW](https://img.shields.io/badge/MIT%20OpenCourseWare-courses-A31F34?style=flat-square)
@@ -84,11 +84,11 @@ Enter where you are and where you want to be. Gapless finds the missing skills, 
 
 O*NET, MIT OpenCourseWare, Khan Academy, YouTube, OpenLearn, OpenStax, LibreTexts, Wikibooks, freeCodeCamp, Microsoft Learn, Onshape, Autodesk Fusion, NASA, FAA, SAMHSA, CDC, OSHA, Cisco NetAcad, ACA, HP LIFE, Google Skills, a curated free certificate catalog, Adzuna, and Groq with OpenRouter fallback.
 
-## 🏅 credential
+## credential
 
 **CCDV-F, Claude Certified Developer Foundations, sponsored through Claude Partner Network**
 
-## 💡 how I build
+## how I build
 
 - Start with the user problem, then choose the smallest system that solves it well
 - Keep secrets and provider keys server-side
@@ -96,11 +96,11 @@ O*NET, MIT OpenCourseWare, Khan Academy, YouTube, OpenLearn, OpenStax, LibreText
 - Prefer clear documentation and decisions another person can maintain
 - Ship, measure, and improve instead of polishing forever
 
-## 🎯 focus areas
+## focus areas
 
 `career tools` · `SwiftUI + Supabase` · `practical AI with fallbacks` · `accessibility` · `plain-language design` · `public-good tech`
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -111,7 +111,7 @@ O*NET, MIT OpenCourseWare, Khan Academy, YouTube, OpenLearn, OpenStax, LibreText
 
 </div>
 
-## 🤝 start a conversation
+## start a conversation
 
 Open to connecting with people building career tools and public-good technology.
 
