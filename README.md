@@ -7,7 +7,7 @@
 [![Gapless](https://img.shields.io/badge/Gapless-portfolio-189EFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/kishankathrotia/gapless-portfolio)
 [![Website](https://img.shields.io/badge/gapless.carrd.co-189EFF?style=for-the-badge&logo=safari&logoColor=white)](https://gapless.carrd.co/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishan-kathrotia)
-[![TestFlight](https://img.shields.io/badge/TestFlight-Build%208%20archiving-189EFF?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/cU9TYpEq)
+[![TestFlight](https://img.shields.io/badge/TestFlight-Recruiting%20testers-189EFF?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/cU9TYpEq)
 
 ![CCDV-F](https://img.shields.io/badge/CCDV--F-Claude%20Certified%20Developer%20Foundations-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-iOS-189EFF?style=flat-square&logo=swift&logoColor=white)
@@ -45,7 +45,7 @@ Full detail: [Gapless portfolio](https://github.com/kishankathrotia/gapless-port
 
 | status | detail |
 |---|---|
-| TestFlight | External testing live, Build 8 archiving |
+| TestFlight | Recruiting testers publicly through the public link |
 | Public link | https://testflight.apple.com/join/cU9TYpEq |
 | Resources | One teaching resource per skill, relevance gate, no repeats across tiers, no generic filler |
 | Resume | Attach or paste, skills already on a resume are left off the gap list |
@@ -66,6 +66,16 @@ Full detail: [Gapless portfolio](https://github.com/kishankathrotia/gapless-port
 O*NET pinpoints the skills needed between current and target roles. Teaching resources come from quality catalogs and provider libraries, checked by a relevance gate in code:
 
 MIT OpenCourseWare, Khan Academy, YouTube teaching videos, OpenLearn, OpenStax, Wikibooks, freeCodeCamp, Microsoft Learn, Onshape, Autodesk, NASA, FAA, SAMHSA, CDC, OSHA, Cisco NetAcad, ACA, HP LIFE, Google Skills, HubSpot Academy, Semrush Academy, Canva Design School, FEMA, NFPA, UL FSRI, EPA, Esri, QGIS, FDA, USDA FSIS, Alison, AccountingCoach, IRS, Joint Commission, CMS, AHRQ, IHI, Saylor Academy, PAHO, WHO Academy, MathWorks, DentalCare, CareQuest, Great Learning, CFPB, Kaggle Learn, OpenAI Academy, Anthropic Academy, Postman Academy, Databricks, Elements of AI, PMI, DisasterReady, College Scorecard, and musictheory.net, plus a curated free certificate catalog of 62 entries and Adzuna for jobs.
+
+## Gapless AI, resume, and provider disclosure
+
+A saved resume is stored in Supabase. When a plan loads, the app sends the resume, current and target roles, and location to the Gapless server on Supabase. If the career directory or a saved plan covers the request, no resume goes to an AI provider. If the role is unknown or the directory is not enough, the AI plan request sends the roles and the first 8,000 characters of the resume to Groq first, or to OpenRouter if Groq is unavailable. A resume rewrite sends name, email, target role, completed skills, and the first 5,000 characters of the resume to Groq or OpenRouter. With no resume, resume help uses a local template and no AI. Learn resources and Jobs do not receive the resume.
+
+Gapless does not redact a resume before sending it. Remove home address, phone number, and ID numbers before adding one. I cannot verify how long Groq, OpenRouter, or the model providers behind them retain what they receive.
+
+Listed resource providers are not partners of Gapless and do not endorse it. Gapless links out to provider pages and does not copy course content. Free access does not mean free reuse. Provider terms, prices, and availability can change.
+
+Full detail: [Gapless portfolio](https://github.com/kishankathrotia/gapless-portfolio)
 
 ## credential
 
